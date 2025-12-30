@@ -5,33 +5,7 @@ import { useInView } from "framer-motion";
 import { useRef } from "react";
 import Image from "next/image";
 import { FaStar, FaQuoteLeft } from "react-icons/fa";
-
-const testimonials = [
-  {
-    name: "Priya Sharma",
-    country: "Australia",
-    university: "University of Melbourne",
-    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&q=80",
-    rating: 5,
-    text: "EduPath made my dream of studying in Australia come true. Their guidance was exceptional, and they helped me through every step of the process. Highly recommended!",
-  },
-  {
-    name: "Rajesh Thapa",
-    country: "USA",
-    university: "MIT",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80",
-    rating: 5,
-    text: "The team at EduPath is professional and knowledgeable. They helped me secure admission to MIT with a scholarship. I couldn't have done it without them.",
-  },
-  {
-    name: "Sita Gurung",
-    country: "UK",
-    university: "Oxford University",
-    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&q=80",
-    rating: 5,
-    text: "From application to visa, EduPath supported me throughout. Their expertise and dedication are unmatched. Thank you for making my Oxford dream a reality!",
-  },
-];
+import { testimonials } from "@/data/homepagedata";
 
 const Testimonials = () => {
   const ref = useRef(null);

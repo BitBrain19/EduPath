@@ -3,34 +3,7 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { FaTrophy, FaUniversity, FaCertificate, FaHandshake } from "react-icons/fa";
-
-const achievements = [
-  {
-    icon: FaTrophy,
-    title: "Award-Winning Service",
-    description: "Recognized as the best education consultancy in Nepal",
-    color: "from-yellow-400 to-yellow-600",
-  },
-  {
-    icon: FaUniversity,
-    title: "50+ Partner Universities",
-    description: "Strong relationships with top universities worldwide",
-    color: "from-blue-500 to-blue-600",
-  },
-  {
-    icon: FaCertificate,
-    title: "Certified Consultants",
-    description: "All our consultants are certified and experienced",
-    color: "from-green-500 to-green-600",
-  },
-  {
-    icon: FaHandshake,
-    title: "Trusted by Thousands",
-    description: "5000+ successful student placements",
-    color: "from-purple-500 to-purple-600",
-  },
-];
+import { achievements } from "@/data/aboutdata";
 
 const Achievements = () => {
   const ref = useRef(null);

@@ -1,45 +1,11 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { FaMapMarkerAlt, FaPhone, FaEnvelope, FaClock, FaWhatsapp } from "react-icons/fa";
+import { FaWhatsapp } from "react-icons/fa";
 import Link from "next/link";
+import { contactDetails, whatsappData } from "@/data/contactdata";
 
 const ContactInfo = () => {
-  const contactDetails = [
-    {
-      icon: FaMapMarkerAlt,
-      title: "Address",
-      content: "Putalisadak, Kathmandu 44600, Nepal",
-      link: "https://maps.google.com/?q=Putalisadak,Kathmandu",
-      color: "text-blue-600",
-      bgColor: "bg-blue-50",
-    },
-    {
-      icon: FaPhone,
-      title: "Phone",
-      content: "+977 985-1234567",
-      link: "tel:+9779851234567",
-      color: "text-green-600",
-      bgColor: "bg-green-50",
-    },
-    {
-      icon: FaEnvelope,
-      title: "Email",
-      content: "info@edupath.com.np",
-      link: "mailto:info@edupath.com.np",
-      color: "text-purple-600",
-      bgColor: "bg-purple-50",
-    },
-    {
-      icon: FaClock,
-      title: "Office Hours",
-      content: "Sun-Fri: 9:00 AM - 6:00 PM",
-      link: null,
-      color: "text-orange-600",
-      bgColor: "bg-orange-50",
-    },
-  ];
-
   return (
     <motion.div
       initial={{ opacity: 0, x: 50 }}
@@ -89,17 +55,17 @@ const ContactInfo = () => {
         <div className="flex items-center space-x-4">
           <FaWhatsapp className="text-4xl" />
           <div>
-            <h3 className="text-xl font-bold mb-1">Chat on WhatsApp</h3>
-            <p className="text-green-50">Get instant responses from our team</p>
+            <h3 className="text-xl font-bold mb-1">{whatsappData.title}</h3>
+            <p className="text-green-50">{whatsappData.description}</p>
           </div>
         </div>
-        <Link href="https://wa.me/9779851234567" target="_blank" rel="noopener noreferrer">
+        <Link href={whatsappData.link} target="_blank" rel="noopener noreferrer">
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             className="mt-4 w-full bg-white text-green-600 px-6 py-3 rounded-lg font-semibold hover:bg-green-50 transition-colors"
           >
-            Start Chat
+            {whatsappData.buttonText}
           </motion.button>
         </Link>
       </motion.div>

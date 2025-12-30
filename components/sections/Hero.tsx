@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import Image from "next/image";
 import { FaGraduationCap, FaWhatsapp } from "react-icons/fa";
+import { heroData } from "@/data/homepagedata";
 
 const Hero = () => {
   return (
@@ -51,8 +52,8 @@ const Hero = () => {
               transition={{ delay: 0.2, duration: 0.8 }}
               className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight"
             >
-              Your Trusted Education Consultancy in{" "}
-              <span className="text-secondary-400">Kathmandu</span>
+              {heroData.title}{" "}
+              <span className="text-secondary-400">{heroData.highlightedWord}</span>
             </motion.h1>
 
             <motion.p
@@ -61,7 +62,7 @@ const Hero = () => {
               transition={{ delay: 0.4, duration: 0.8 }}
               className="text-lg sm:text-xl md:text-2xl text-gray-200 mb-4 font-semibold"
             >
-              Study Abroad with Confidence
+              {heroData.subtitle}
             </motion.p>
 
             <motion.p
@@ -70,7 +71,7 @@ const Hero = () => {
               transition={{ delay: 0.6, duration: 0.8 }}
               className="text-base sm:text-lg text-gray-300 mb-6 sm:mb-8 leading-relaxed"
             >
-              Expert guidance for Australia, USA, UK, Canada & Japan. Free counseling to help you choose the right path.
+              {heroData.description}
             </motion.p>
 
             <motion.div
@@ -79,24 +80,24 @@ const Hero = () => {
               transition={{ delay: 0.8, duration: 0.8 }}
               className="flex flex-col sm:flex-row gap-4"
             >
-              <Link href="/free-counseling">
+              <Link href={heroData.buttons.primary.href}>
                 <motion.button
                   whileHover={{ scale: 1.05, y: -2 }}
                   whileTap={{ scale: 0.95 }}
                   className="flex items-center justify-center space-x-2 bg-white text-primary-700 px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold text-base sm:text-lg shadow-xl hover:shadow-2xl transition-all duration-300 w-full sm:w-auto"
                 >
                   <FaGraduationCap className="text-lg sm:text-xl" />
-                  <span>Free Counseling</span>
+                  <span>{heroData.buttons.primary.text}</span>
                 </motion.button>
               </Link>
-              <Link href="https://wa.me/9779851234567" target="_blank" rel="noopener noreferrer">
+              <Link href={heroData.buttons.secondary.href} target="_blank" rel="noopener noreferrer">
                 <motion.button
                   whileHover={{ scale: 1.05, y: -2 }}
                   whileTap={{ scale: 0.95 }}
                   className="flex items-center justify-center space-x-2 bg-[#25D366] text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold text-base sm:text-lg shadow-xl hover:shadow-2xl transition-all duration-300 w-full sm:w-auto"
                 >
                   <FaWhatsapp className="text-lg sm:text-xl" />
-                  <span>WhatsApp Us</span>
+                  <span>{heroData.buttons.secondary.text}</span>
                 </motion.button>
               </Link>
             </motion.div>
@@ -121,8 +122,8 @@ const Hero = () => {
             >
               <div className="relative w-full h-[300px] sm:h-[400px] md:h-[500px] lg:h-[600px] rounded-2xl overflow-hidden shadow-2xl ring-4 ring-white/20">
                 <Image
-                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80"
-                  alt="Students studying together"
+                  src={heroData.heroImage.src}
+                  alt={heroData.heroImage.alt}
                   fill
                   className="object-cover"
                   priority

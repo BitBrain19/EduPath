@@ -1,7 +1,10 @@
+import dynamic from "next/dynamic";
 import ContactHero from "@/components/sections/contact/ContactHero";
-import ContactForm from "@/components/sections/contact/ContactForm";
-import ContactInfo from "@/components/sections/contact/ContactInfo";
-import MapSection from "@/components/sections/contact/MapSection";
+
+// Dynamically import contact sections for better performance
+const ContactForm = dynamic(() => import("@/components/sections/contact/ContactForm"));
+const ContactInfo = dynamic(() => import("@/components/sections/contact/ContactInfo"));
+const MapSection = dynamic(() => import("@/components/sections/contact/MapSection"));
 
 export const metadata = {
   title: "Contact Us | EduPath Consultancy",

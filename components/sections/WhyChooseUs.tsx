@@ -2,38 +2,8 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef, useEffect, useState } from "react";
-import { FaAward, FaUsers, FaCheckCircle, FaGlobe } from "react-icons/fa";
-
-const stats = [
-  {
-    icon: FaAward,
-    number: 15,
-    suffix: "+",
-    label: "Years of Experience",
-    color: "from-blue-500 to-blue-600",
-  },
-  {
-    icon: FaUsers,
-    number: 5000,
-    suffix: "+",
-    label: "Students Placed",
-    color: "from-green-500 to-green-600",
-  },
-  {
-    icon: FaCheckCircle,
-    number: 95,
-    suffix: "%",
-    label: "Visa Success Rate",
-    color: "from-purple-500 to-purple-600",
-  },
-  {
-    icon: FaGlobe,
-    number: 50,
-    suffix: "+",
-    label: "Partner Universities",
-    color: "from-orange-500 to-orange-600",
-  },
-];
+import { FaCheckCircle } from "react-icons/fa";
+import { stats, whyChooseUsFeatures } from "@/data/homepagedata";
 
 const AnimatedCounter = ({ value, suffix }: { value: number; suffix: string }) => {
   const [count, setCount] = useState(0);
@@ -68,14 +38,7 @@ const WhyChooseUs = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
-  const features = [
-    "Expert consultants with years of experience",
-    "Personalized guidance for each student",
-    "Strong relationships with top universities",
-    "End-to-end support from application to visa",
-    "Transparent process with no hidden fees",
-    "Proven track record of success",
-  ];
+
 
   return (
     <section ref={ref} className="py-12 sm:py-16 md:py-20 bg-gradient-to-br from-primary-50 to-secondary-50">
@@ -134,7 +97,7 @@ const WhyChooseUs = () => {
             What Makes Us Different
           </h3>
           <div className="grid md:grid-cols-2 gap-6">
-            {features.map((feature, index) => (
+            {whyChooseUsFeatures.map((feature, index) => (
               <motion.div
                 key={feature}
                 initial={{ opacity: 0, x: -20 }}

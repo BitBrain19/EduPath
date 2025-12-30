@@ -4,62 +4,8 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import Link from "next/link";
-import { FaUserGraduate, FaFileAlt, FaPassport, FaBook, FaCheckCircle, FaArrowRight } from "react-icons/fa";
-
-const services = [
-  {
-    icon: FaUserGraduate,
-    title: "Free Counseling",
-    description: "Expert guidance to help you choose the right course and university based on your interests and career goals.",
-    features: [
-      "Personalized career counseling",
-      "University and course selection",
-      "Scholarship opportunities",
-      "Application timeline planning",
-    ],
-    color: "from-blue-500 to-blue-600",
-    bgColor: "bg-blue-50",
-  },
-  {
-    icon: FaFileAlt,
-    title: "Application Support",
-    description: "Complete assistance with university applications, document preparation, and submission processes.",
-    features: [
-      "Application form filling",
-      "Document preparation and verification",
-      "Statement of Purpose (SOP) writing",
-      "Letter of Recommendation (LOR) assistance",
-    ],
-    color: "from-green-500 to-green-600",
-    bgColor: "bg-green-50",
-  },
-  {
-    icon: FaPassport,
-    title: "Visa Processing",
-    description: "Professional visa application support with high success rate. We handle all documentation and procedures.",
-    features: [
-      "Visa application preparation",
-      "Document verification",
-      "Interview preparation",
-      "Post-visa support",
-    ],
-    color: "from-purple-500 to-purple-600",
-    bgColor: "bg-purple-50",
-  },
-  {
-    icon: FaBook,
-    title: "Test Preparation",
-    description: "Comprehensive preparation for IELTS, PTE, TOEFL, and other standardized tests with expert tutors.",
-    features: [
-      "IELTS preparation",
-      "PTE coaching",
-      "TOEFL training",
-      "Mock tests and practice materials",
-    ],
-    color: "from-orange-500 to-orange-600",
-    bgColor: "bg-orange-50",
-  },
-];
+import { FaCheckCircle, FaArrowRight } from "react-icons/fa";
+import { servicesDetailData } from "@/data/servicesdata";
 
 const ServicesList = () => {
   const ref = useRef(null);
@@ -69,7 +15,7 @@ const ServicesList = () => {
     <section ref={ref} className="py-12 sm:py-16 md:py-20 bg-gray-50">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="space-y-12 sm:space-y-16 md:space-y-20">
-          {services.map((service, index) => (
+          {servicesDetailData.map((service, index) => (
             <motion.div
               key={service.title}
               initial={{ opacity: 0, y: 50 }}

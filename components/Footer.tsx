@@ -2,31 +2,16 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { FaGraduationCap, FaFacebook, FaTwitter, FaInstagram, FaLinkedin, FaPhone, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
+import { FaGraduationCap, FaPhone, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
+import { 
+  companyInfo, 
+  quickLinks, 
+  studyDestinationLinks, 
+  socialLinks, 
+  contactInfo 
+} from "@/data/footerdata";
 
 const Footer = () => {
-  const quickLinks = [
-    { href: "/about", label: "About Us" },
-    { href: "/services", label: "Our Services" },
-    { href: "/countries", label: "Study Destinations" },
-    { href: "/contact", label: "Contact Us" },
-  ];
-
-  const countries = [
-    { href: "/countries#australia", label: "Australia" },
-    { href: "/countries#usa", label: "USA" },
-    { href: "/countries#uk", label: "UK" },
-    { href: "/countries#canada", label: "Canada" },
-    { href: "/countries#japan", label: "Japan" },
-  ];
-
-  const socialLinks = [
-    { icon: FaFacebook, href: "#", label: "Facebook" },
-    { icon: FaTwitter, href: "#", label: "Twitter" },
-    { icon: FaInstagram, href: "#", label: "Instagram" },
-    { icon: FaLinkedin, href: "#", label: "LinkedIn" },
-  ];
-
   return (
     <footer className="bg-gray-900 text-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
@@ -40,10 +25,10 @@ const Footer = () => {
           >
             <Link href="/" className="flex items-center space-x-2 mb-4">
               <FaGraduationCap className="text-3xl text-primary-400" />
-              <span className="text-2xl font-bold">EduPath</span>
+              <span className="text-2xl font-bold">{companyInfo.name}</span>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Nepal's most trusted education consultancy, guiding students to top universities worldwide since 2009.
+              {companyInfo.tagline}
             </p>
             <div className="flex space-x-4 mt-6">
               {socialLinks.map((social, index) => (
@@ -98,7 +83,7 @@ const Footer = () => {
           >
             <h3 className="text-lg font-semibold mb-4">Study Destinations</h3>
             <ul className="space-y-2">
-              {countries.map((country) => (
+              {studyDestinationLinks.map((country) => (
                 <li key={country.href}>
                   <Link
                     href={country.href}
@@ -123,25 +108,25 @@ const Footer = () => {
               <li className="flex items-start space-x-3">
                 <FaMapMarkerAlt className="text-primary-400 mt-1 flex-shrink-0" />
                 <span className="text-gray-400 text-sm">
-                  Putalisadak, Kathmandu 44600, Nepal
+                  {contactInfo.address}
                 </span>
               </li>
               <li className="flex items-center space-x-3">
                 <FaPhone className="text-primary-400 flex-shrink-0" />
                 <a
-                  href="tel:+9779851234567"
+                  href={contactInfo.phoneHref}
                   className="text-gray-400 hover:text-primary-400 transition-colors text-sm"
                 >
-                  +977 985-1234567
+                  {contactInfo.phone}
                 </a>
               </li>
               <li className="flex items-center space-x-3">
                 <FaEnvelope className="text-primary-400 flex-shrink-0" />
                 <a
-                  href="mailto:info@edupath.com.np"
+                  href={contactInfo.emailHref}
                   className="text-gray-400 hover:text-primary-400 transition-colors text-sm"
                 >
-                  info@edupath.com.np
+                  {contactInfo.email}
                 </a>
               </li>
             </ul>
@@ -156,7 +141,7 @@ const Footer = () => {
           transition={{ duration: 0.5, delay: 0.4 }}
           className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400 text-sm"
         >
-          <p>&copy; {new Date().getFullYear()} EduPath Consultancy. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} {companyInfo.name} Consultancy. All rights reserved.</p>
         </motion.div>
       </div>
     </footer>

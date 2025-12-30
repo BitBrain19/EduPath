@@ -1,5 +1,8 @@
+import dynamic from "next/dynamic";
 import CountriesHero from "@/components/sections/countries/CountriesHero";
-import CountriesGrid from "@/components/sections/countries/CountriesGrid";
+
+// Dynamically import CountriesGrid for better performance
+const CountriesGrid = dynamic(() => import("@/components/sections/countries/CountriesGrid"));
 
 export const metadata = {
   title: "Study Destinations | EduPath Consultancy",

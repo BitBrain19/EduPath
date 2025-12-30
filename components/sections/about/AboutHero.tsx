@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
+import { aboutHeroData } from "@/data/aboutdata";
 
 const AboutHero = () => {
   return (
@@ -27,9 +27,9 @@ const AboutHero = () => {
           transition={{ duration: 0.8 }}
           className="text-center text-white max-w-3xl mx-auto"
         >
-          <h1 className="text-5xl md:text-6xl font-bold mb-6">About EduPath</h1>
+          <h1 className="text-5xl md:text-6xl font-bold mb-6">{aboutHeroData.title}</h1>
           <p className="text-xl md:text-2xl text-gray-200">
-            Your trusted partner in education consultancy since 2009
+            {aboutHeroData.description}
           </p>
         </motion.div>
       </div>

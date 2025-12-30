@@ -4,34 +4,7 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import Link from "next/link";
-import { FaUserGraduate, FaFileAlt, FaPassport, FaBook } from "react-icons/fa";
-
-const services = [
-  {
-    icon: FaUserGraduate,
-    title: "Free Counseling",
-    description: "Expert guidance to help you choose the right course and university based on your interests and career goals.",
-    color: "from-blue-500 to-blue-600",
-  },
-  {
-    icon: FaFileAlt,
-    title: "Application Support",
-    description: "Complete assistance with university applications, document preparation, and submission processes.",
-    color: "from-green-500 to-green-600",
-  },
-  {
-    icon: FaPassport,
-    title: "Visa Processing",
-    description: "Professional visa application support with high success rate. We handle all documentation and procedures.",
-    color: "from-purple-500 to-purple-600",
-  },
-  {
-    icon: FaBook,
-    title: "Test Preparation",
-    description: "Comprehensive preparation for IELTS, PTE, TOEFL, and other standardized tests with expert tutors.",
-    color: "from-orange-500 to-orange-600",
-  },
-];
+import { services } from "@/data/homepagedata";
 
 const Services = () => {
   const ref = useRef(null);

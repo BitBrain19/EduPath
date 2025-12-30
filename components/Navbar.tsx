@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { FaGraduationCap, FaBars, FaTimes } from "react-icons/fa";
+import { navLinks, companyName } from "@/data/navbardata";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -86,14 +87,6 @@ const Navbar = () => {
     };
   }, [isOpen]);
 
-  const navLinks = [
-    { href: "/", label: "Home" },
-    { href: "/about", label: "About" },
-    { href: "/services", label: "Services" },
-    { href: "/countries", label: "Countries" },
-    { href: "/contact", label: "Contact" },
-  ];
-
   const isActive = (href: string) => pathname === href;
 
   const isHomePage = pathname === "/";
@@ -131,7 +124,7 @@ const Navbar = () => {
           <div className="hidden lg:flex items-center space-x-4 xl:space-x-8">
             {navLinks.map((link) => (
               <Link
-                key={link.href}
+              {companyName}link.href}
                 href={link.href}
                 className={`relative px-2 xl:px-3 py-2 text-sm xl:text-base font-medium transition-colors whitespace-nowrap ${
                   isActive(link.href)

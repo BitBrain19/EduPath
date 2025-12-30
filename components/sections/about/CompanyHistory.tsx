@@ -3,39 +3,11 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import Image from "next/image";
-import { FaHistory, FaAward, FaUsers, FaGlobe } from "react-icons/fa";
+import { milestones } from "@/data/aboutdata";
 
 const CompanyHistory = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
-
-  const milestones = [
-    {
-      year: "2009",
-      title: "Founded",
-      description: "EduPath Consultancy was established in Kathmandu with a vision to help Nepalese students achieve their study abroad dreams.",
-      icon: FaHistory,
-    },
-    {
-      year: "2015",
-      title: "Expansion",
-      description: "Expanded services to cover all major study destinations including Australia, USA, UK, Canada, and Japan.",
-      icon: FaGlobe,
-    },
-    {
-      year: "2018",
-      title: "5000+ Students",
-      description: "Reached a milestone of successfully placing over 5000 students in top universities worldwide.",
-      icon: FaUsers,
-    },
-    {
-      year: "2024",
-      title: "15 Years",
-      description: "Celebrating 15 years of excellence with 95% visa success rate and partnerships with 50+ universities.",
-      icon: FaAward,
-    },
-  ];
 
   return (
     <section ref={ref} className="py-12 sm:py-16 md:py-20 bg-white">

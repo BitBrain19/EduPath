@@ -1,8 +1,11 @@
+import dynamic from "next/dynamic";
 import AboutHero from "@/components/sections/about/AboutHero";
-import CompanyHistory from "@/components/sections/about/CompanyHistory";
-import MissionVision from "@/components/sections/about/MissionVision";
-import Team from "@/components/sections/about/Team";
-import Achievements from "@/components/sections/about/Achievements";
+
+// Dynamically import non-critical sections
+const CompanyHistory = dynamic(() => import("@/components/sections/about/CompanyHistory"));
+const MissionVision = dynamic(() => import("@/components/sections/about/MissionVision"));
+const Team = dynamic(() => import("@/components/sections/about/Team"));
+const Achievements = dynamic(() => import("@/components/sections/about/Achievements"));
 
 export const metadata = {
   title: "About Us | EduPath Consultancy",

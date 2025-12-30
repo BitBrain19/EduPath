@@ -5,37 +5,7 @@ import { useInView } from "framer-motion";
 import { useRef } from "react";
 import Image from "next/image";
 import { FaLinkedin, FaEnvelope } from "react-icons/fa";
-
-const teamMembers = [
-  {
-    name: "Rajesh Kumar",
-    position: "Founder & CEO",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&q=80",
-    bio: "15+ years of experience in education consultancy",
-    email: "rajesh@edupath.com.np",
-  },
-  {
-    name: "Priya Sharma",
-    position: "Senior Consultant",
-    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&q=80",
-    bio: "Expert in Australia and UK admissions",
-    email: "priya@edupath.com.np",
-  },
-  {
-    name: "Amit Thapa",
-    position: "Visa Specialist",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&q=80",
-    bio: "95% visa success rate with 10+ years experience",
-    email: "amit@edupath.com.np",
-  },
-  {
-    name: "Sita Gurung",
-    position: "Test Preparation Lead",
-    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&q=80",
-    bio: "IELTS and PTE expert trainer",
-    email: "sita@edupath.com.np",
-  },
-];
+import { teamMembers } from "@/data/aboutdata";
 
 const Team = () => {
   const ref = useRef(null);

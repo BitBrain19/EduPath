@@ -5,44 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-
-const countries = [
-  {
-    id: "australia",
-    name: "Australia",
-    flag: "https://flagcdn.com/w320/au.png",
-    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80",
-    description: "World-class universities and stunning landscapes",
-  },
-  {
-    id: "usa",
-    name: "USA",
-    flag: "https://flagcdn.com/w320/us.png",
-    image: "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600&q=80",
-    description: "Top-ranked institutions and diverse opportunities",
-  },
-  {
-    id: "uk",
-    name: "UK",
-    flag: "https://flagcdn.com/w320/gb.png",
-    image: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=80",
-    description: "Rich academic heritage and cultural excellence",
-  },
-  {
-    id: "canada",
-    name: "Canada",
-    flag: "https://flagcdn.com/w320/ca.png",
-    image: "https://images.unsplash.com/photo-1519834785169-98be25ec3f84?w=600&q=80",
-    description: "High-quality education and welcoming environment",
-  },
-  {
-    id: "japan",
-    name: "Japan",
-    flag: "https://flagcdn.com/w320/jp.png",
-    image: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&q=80",
-    description: "Innovation, technology, and unique culture",
-  },
-];
+import { studyDestinations } from "@/data/homepagedata";
 
 const StudyDestinations = () => {
   const ref = useRef(null);
@@ -66,7 +29,7 @@ const StudyDestinations = () => {
         </motion.div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-          {countries.map((country, index) => (
+          {studyDestinations.map((country, index) => (
             <motion.div
               key={country.id}
               initial={{ opacity: 0, y: 50 }}

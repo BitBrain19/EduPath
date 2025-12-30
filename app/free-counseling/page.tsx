@@ -1,5 +1,8 @@
+import dynamic from "next/dynamic";
 import CounselingHero from "@/components/sections/counseling/CounselingHero";
-import CounselingForm from "@/components/sections/counseling/CounselingForm";
+
+// Dynamically import CounselingForm for better performance
+const CounselingForm = dynamic(() => import("@/components/sections/counseling/CounselingForm"));
 
 export const metadata = {
   title: "Free Counseling | EduPath Consultancy",

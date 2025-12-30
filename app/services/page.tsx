@@ -1,5 +1,8 @@
+import dynamic from "next/dynamic";
 import ServicesHero from "@/components/sections/services/ServicesHero";
-import ServicesList from "@/components/sections/services/ServicesList";
+
+// Dynamically import ServicesList for better performance
+const ServicesList = dynamic(() => import("@/components/sections/services/ServicesList"));
 
 export const metadata = {
   title: "Our Services | EduPath Consultancy",

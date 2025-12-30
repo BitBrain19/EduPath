@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { contactHeroData } from "@/data/contactdata";
 
 const ContactHero = () => {
   return (
@@ -26,9 +27,9 @@ const ContactHero = () => {
           transition={{ duration: 0.8 }}
           className="text-center text-white max-w-3xl mx-auto"
         >
-          <h1 className="text-5xl md:text-6xl font-bold mb-6">Contact Us</h1>
+          <h1 className="text-5xl md:text-6xl font-bold mb-6">{contactHeroData.title}</h1>
           <p className="text-xl md:text-2xl text-gray-200">
-            Get in touch with our expert consultants
+            {contactHeroData.description}
           </p>
         </motion.div>
       </div>

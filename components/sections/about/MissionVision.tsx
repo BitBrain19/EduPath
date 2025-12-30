@@ -3,7 +3,8 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { FaBullseye, FaEye, FaHandshake } from "react-icons/fa";
+import { FaHandshake } from "react-icons/fa";
+import { missionData, visionData, coreValues } from "@/data/aboutdata";
 
 const MissionVision = () => {
   const ref = useRef(null);
@@ -26,16 +27,13 @@ const MissionVision = () => {
               <motion.div
                 whileHover={{ rotate: 360 }}
                 transition={{ duration: 0.5 }}
-                className="w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center mb-6"
+                className={`w-20 h-20 bg-gradient-to-br ${missionData.color} rounded-full flex items-center justify-center mb-6`}
               >
-                <FaBullseye className="text-white text-3xl" />
+                <missionData.icon className="text-white text-3xl" />
               </motion.div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Mission</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">{missionData.title}</h2>
               <p className="text-gray-700 leading-relaxed text-lg">
-                To empower Nepalese students with expert guidance and comprehensive support
-                to achieve their study abroad dreams. We are committed to providing
-                transparent, personalized, and reliable consultancy services that open doors
-                to world-class education opportunities.
+                {missionData.description}
               </p>
             </motion.div>
           </motion.div>
@@ -53,16 +51,13 @@ const MissionVision = () => {
               <motion.div
                 whileHover={{ rotate: 360 }}
                 transition={{ duration: 0.5 }}
-                className="w-20 h-20 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center mb-6"
+                className={`w-20 h-20 bg-gradient-to-br ${visionData.color} rounded-full flex items-center justify-center mb-6`}
               >
-                <FaEye className="text-white text-3xl" />
+                <visionData.icon className="text-white text-3xl" />
               </motion.div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Vision</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">{visionData.title}</h2>
               <p className="text-gray-700 leading-relaxed text-lg">
-                To become Nepal's most trusted and leading education consultancy, recognized
-                for excellence in student placement, visa success, and comprehensive support.
-                We envision a future where every aspiring student has access to quality
-                education guidance and achieves their academic and career goals.
+                {visionData.description}
               </p>
             </motion.div>
           </motion.div>
@@ -90,24 +85,14 @@ const MissionVision = () => {
               <h2 className="text-3xl font-bold">Our Core Values</h2>
             </div>
             <div className="grid md:grid-cols-3 gap-6">
-              <div>
-                <h3 className="font-semibold text-lg mb-2">Integrity</h3>
-                <p className="text-white/90">
-                  Transparent and honest in all our dealings
-                </p>
-              </div>
-              <div>
-                <h3 className="font-semibold text-lg mb-2">Excellence</h3>
-                <p className="text-white/90">
-                  Committed to delivering the highest quality service
-                </p>
-              </div>
-              <div>
-                <h3 className="font-semibold text-lg mb-2">Student-Centric</h3>
-                <p className="text-white/90">
-                  Your success is our top priority
-                </p>
-              </div>
+              {coreValues.map((value) => (
+                <div key={value.title}>
+                  <h3 className="font-semibold text-lg mb-2">{value.title}</h3>
+                  <p className="text-white/90">
+                    {value.description}
+                  </p>
+                </div>
+              ))}
             </div>
           </motion.div>
         </motion.div>
