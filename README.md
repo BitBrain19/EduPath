@@ -1,5 +1,6 @@
 # EduPath Consultancy Website
-websitlink - https://edupath12.netlify.app/
+
+ https://edupath12.netlify.app
 
 A modern, fully responsive Next.js website for EduPath Consultancy - Nepal's trusted education consultancy.
 
