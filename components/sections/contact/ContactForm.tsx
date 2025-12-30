@@ -43,88 +43,90 @@ const ContactForm = () => {
       initial={{ opacity: 0, x: -50 }}
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.6 }}
-      className="bg-white rounded-2xl p-6 sm:p-8 shadow-xl"
+      className="bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-gray-100"
     >
-      <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 sm:mb-6">Send us a Message</h2>
+      <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 sm:mb-8">Send us a Message</h2>
       
       {submitted ? (
         <motion.div
           initial={{ scale: 0 }}
           animate={{ scale: 1 }}
-          className="bg-green-50 border border-green-200 rounded-lg p-6 text-center"
+          className="bg-green-50 border border-green-200 rounded-lg p-8 text-center"
         >
           <div className="text-green-600 text-5xl mb-4">✓</div>
           <h3 className="text-xl font-bold text-green-800 mb-2">Message Sent!</h3>
-          <p className="text-green-700">We'll get back to you soon.</p>
+          <p className="text-green-700">We&apos;ll get back to you soon.</p>
         </motion.div>
       ) : (
         <form onSubmit={handleSubmit} className="space-y-6">
-          <div>
-            <label htmlFor="name" className="block text-gray-700 font-semibold mb-2">
-              <FaUser className="inline mr-2" />
-              Full Name
-            </label>
-            <input
-              type="text"
-              id="name"
-              name="name"
-              value={formData.name}
-              onChange={handleChange}
-              required
-              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all"
-              placeholder="Enter your full name"
-            />
-          </div>
+          <div className="space-y-6">
+            <div>
+              <label htmlFor="name" className="block text-gray-700 font-semibold mb-2">
+                <FaUser className="inline mr-2 text-primary-500" />
+                Full Name
+              </label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                value={formData.name}
+                onChange={handleChange}
+                required
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all outline-none"
+                placeholder="Enter your full name"
+              />
+            </div>
 
-          <div>
-            <label htmlFor="email" className="block text-gray-700 font-semibold mb-2">
-              <FaEnvelope className="inline mr-2" />
-              Email Address
-            </label>
-            <input
-              type="email"
-              id="email"
-              name="email"
-              value={formData.email}
-              onChange={handleChange}
-              required
-              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all"
-              placeholder="Enter your email"
-            />
-          </div>
+            <div>
+              <label htmlFor="email" className="block text-gray-700 font-semibold mb-2">
+                <FaEnvelope className="inline mr-2 text-primary-500" />
+                Email Address
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                value={formData.email}
+                onChange={handleChange}
+                required
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all outline-none"
+                placeholder="Enter your email"
+              />
+            </div>
 
-          <div>
-            <label htmlFor="phone" className="block text-gray-700 font-semibold mb-2">
-              <FaPhone className="inline mr-2" />
-              Phone Number
-            </label>
-            <input
-              type="tel"
-              id="phone"
-              name="phone"
-              value={formData.phone}
-              onChange={handleChange}
-              required
-              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all"
-              placeholder="Enter your phone number"
-            />
-          </div>
+            <div>
+              <label htmlFor="phone" className="block text-gray-700 font-semibold mb-2">
+                <FaPhone className="inline mr-2 text-primary-500" />
+                Phone Number
+              </label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                value={formData.phone}
+                onChange={handleChange}
+                required
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all outline-none"
+                placeholder="Enter your phone number"
+              />
+            </div>
 
-          <div>
-            <label htmlFor="message" className="block text-gray-700 font-semibold mb-2">
-              <FaComment className="inline mr-2" />
-              Message
-            </label>
-            <textarea
-              id="message"
-              name="message"
-              value={formData.message}
-              onChange={handleChange}
-              required
-              rows={5}
-              className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all resize-none"
-              placeholder="Tell us how we can help you"
-            />
+            <div>
+              <label htmlFor="message" className="block text-gray-700 font-semibold mb-2">
+                <FaComment className="inline mr-2 text-primary-500" />
+                Message
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                value={formData.message}
+                onChange={handleChange}
+                required
+                rows={5}
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all outline-none resize-none"
+                placeholder="Tell us how we can help you"
+              />
+            </div>
           </div>
 
           <motion.button

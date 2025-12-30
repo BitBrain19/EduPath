@@ -79,4 +79,3 @@ const CompanyHistory = () => {
 };
 
 export default CompanyHistory;
-

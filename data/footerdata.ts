@@ -22,7 +22,8 @@ export interface ContactInfo {
 
 export const companyInfo = {
   name: "EduPath",
-  tagline: "Nepal's most trusted education consultancy, guiding students to top universities worldwide since 2009.",
+  tagline:
+    "Nepal's most trusted education consultancy, guiding students to top universities worldwide since 2009.",
   foundedYear: 2009,
 };
 

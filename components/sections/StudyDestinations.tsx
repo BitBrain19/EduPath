@@ -24,7 +24,8 @@ const StudyDestinations = () => {
             Study Destinations
           </h2>
           <p className="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto px-4">
-            Explore top study destinations around the world with our expert guidance
+            Explore top study destinations around the world with our expert
+            guidance
           </p>
         </motion.div>
 
@@ -36,7 +37,7 @@ const StudyDestinations = () => {
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6, delay: index * 0.1 }}
             >
-              <Link 
+              <Link
                 href={`/countries#${country.id}`}
                 onClick={(e) => {
                   // Allow default navigation, smooth scroll will happen via CSS
@@ -107,4 +108,3 @@ const StudyDestinations = () => {
 };
 
 export default StudyDestinations;
-

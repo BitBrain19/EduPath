@@ -35,7 +35,9 @@ const CounselingHero = () => {
           >
             <FaGraduationCap className="text-6xl" />
           </motion.div>
-          <h1 className="text-5xl md:text-6xl font-bold mb-6">{counselingHeroData.title}</h1>
+          <h1 className="text-5xl md:text-6xl font-bold mb-6">
+            {counselingHeroData.title}
+          </h1>
           <p className="text-xl md:text-2xl text-gray-200">
             {counselingHeroData.description}
           </p>
@@ -46,4 +48,3 @@ const CounselingHero = () => {
 };
 
 export default CounselingHero;
-

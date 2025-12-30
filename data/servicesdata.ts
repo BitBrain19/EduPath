@@ -24,7 +24,8 @@ export const servicesDetailData: ServiceDetail[] = [
   {
     icon: FaUserGraduate,
     title: "Free Counseling",
-    description: "Expert guidance to help you choose the right course and university based on your interests and career goals.",
+    description:
+      "Expert guidance to help you choose the right course and university based on your interests and career goals.",
     features: [
       "Personalized career counseling",
       "University and course selection",
@@ -37,7 +38,8 @@ export const servicesDetailData: ServiceDetail[] = [
   {
     icon: FaFileAlt,
     title: "Application Support",
-    description: "Complete assistance with university applications, document preparation, and submission processes.",
+    description:
+      "Complete assistance with university applications, document preparation, and submission processes.",
     features: [
       "Application form filling",
       "Document preparation and verification",
@@ -50,7 +52,8 @@ export const servicesDetailData: ServiceDetail[] = [
   {
     icon: FaPassport,
     title: "Visa Processing",
-    description: "Professional visa application support with high success rate. We handle all documentation and procedures.",
+    description:
+      "Professional visa application support with high success rate. We handle all documentation and procedures.",
     features: [
       "Visa application preparation",
       "Document verification",
@@ -63,7 +66,8 @@ export const servicesDetailData: ServiceDetail[] = [
   {
     icon: FaBook,
     title: "Test Preparation",
-    description: "Comprehensive preparation for IELTS, PTE, TOEFL, and other standardized tests with expert tutors.",
+    description:
+      "Comprehensive preparation for IELTS, PTE, TOEFL, and other standardized tests with expert tutors.",
     features: [
       "IELTS preparation",
       "PTE coaching",

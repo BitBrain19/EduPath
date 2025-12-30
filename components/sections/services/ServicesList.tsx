@@ -29,7 +29,9 @@ const ServicesList = () => {
                 className={`${index % 2 === 1 ? "md:order-2" : ""}`}
                 whileHover={{ scale: 1.05 }}
               >
-                <div className={`${service.bgColor} rounded-2xl p-12 h-full flex flex-col items-center justify-center`}>
+                <div
+                  className={`${service.bgColor} rounded-2xl p-12 h-full flex flex-col items-center justify-center`}
+                >
                   <motion.div
                     whileHover={{ rotate: 360, scale: 1.1 }}
                     transition={{ duration: 0.5 }}
@@ -49,7 +51,7 @@ const ServicesList = () => {
               <motion.div className={index % 2 === 1 ? "md:order-1" : ""}>
                 <div className="bg-white rounded-2xl p-8 shadow-lg">
                   <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                    What's Included
+                    What&apos;s Included
                   </h3>
                   <ul className="space-y-4 mb-8">
                     {service.features.map((feature, idx) => (
@@ -86,4 +88,3 @@ const ServicesList = () => {
 };
 
 export default ServicesList;
-

@@ -31,7 +31,9 @@ const MissionVision = () => {
               >
                 <missionData.icon className="text-white text-3xl" />
               </motion.div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">{missionData.title}</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">
+                {missionData.title}
+              </h2>
               <p className="text-gray-700 leading-relaxed text-lg">
                 {missionData.description}
               </p>
@@ -55,7 +57,9 @@ const MissionVision = () => {
               >
                 <visionData.icon className="text-white text-3xl" />
               </motion.div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">{visionData.title}</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">
+                {visionData.title}
+              </h2>
               <p className="text-gray-700 leading-relaxed text-lg">
                 {visionData.description}
               </p>
@@ -88,9 +92,7 @@ const MissionVision = () => {
               {coreValues.map((value) => (
                 <div key={value.title}>
                   <h3 className="font-semibold text-lg mb-2">{value.title}</h3>
-                  <p className="text-white/90">
-                    {value.description}
-                  </p>
+                  <p className="text-white/90">{value.description}</p>
                 </div>
               ))}
             </div>
@@ -102,4 +104,3 @@ const MissionVision = () => {
 };
 
 export default MissionVision;
-

@@ -4,7 +4,12 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import Image from "next/image";
-import { FaMapMarkerAlt, FaGraduationCap, FaDollarSign, FaLanguage } from "react-icons/fa";
+import {
+  FaMapMarkerAlt,
+  FaGraduationCap,
+  FaDollarSign,
+  FaLanguage,
+} from "react-icons/fa";
 import { countries } from "@/data/countriesdata";
 
 const CountriesGrid = () => {
@@ -65,14 +70,20 @@ const CountriesGrid = () => {
                     <div className="flex items-start space-x-3">
                       <FaGraduationCap className="text-primary-600 text-xl mt-1" />
                       <div>
-                        <p className="font-semibold text-gray-900">Universities</p>
-                        <p className="text-gray-600">{country.details.universities}</p>
+                        <p className="font-semibold text-gray-900">
+                          Universities
+                        </p>
+                        <p className="text-gray-600">
+                          {country.details.universities}
+                        </p>
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
                       <FaDollarSign className="text-primary-600 text-xl mt-1" />
                       <div>
-                        <p className="font-semibold text-gray-900">Tuition Fees</p>
+                        <p className="font-semibold text-gray-900">
+                          Tuition Fees
+                        </p>
                         <p className="text-gray-600">{country.details.cost}</p>
                       </div>
                     </div>
@@ -80,7 +91,9 @@ const CountriesGrid = () => {
                       <FaLanguage className="text-primary-600 text-xl mt-1" />
                       <div>
                         <p className="font-semibold text-gray-900">Language</p>
-                        <p className="text-gray-600">{country.details.language}</p>
+                        <p className="text-gray-600">
+                          {country.details.language}
+                        </p>
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
@@ -92,10 +105,15 @@ const CountriesGrid = () => {
                     </div>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-gray-900 mb-3">Highlights</h4>
+                    <h4 className="font-semibold text-gray-900 mb-3">
+                      Highlights
+                    </h4>
                     <ul className="space-y-2">
                       {country.highlights.map((highlight) => (
-                        <li key={highlight} className="flex items-center space-x-2">
+                        <li
+                          key={highlight}
+                          className="flex items-center space-x-2"
+                        >
                           <div className="w-2 h-2 bg-primary-600 rounded-full"></div>
                           <span className="text-gray-700">{highlight}</span>
                         </li>
@@ -113,4 +131,3 @@ const CountriesGrid = () => {
 };
 
 export default CountriesGrid;
-

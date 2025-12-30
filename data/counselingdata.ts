@@ -10,7 +10,8 @@ export const counselingHeroData: HeroData = {
 
 export const counselingFormData = {
   title: "Book Your Free Counseling Session",
-  description: "Fill out the form below and our expert consultants will get in touch with you within 24 hours.",
+  description:
+    "Fill out the form below and our expert consultants will get in touch with you within 24 hours.",
   fields: {
     name: {
       label: "Full Name",
@@ -30,14 +31,7 @@ export const counselingFormData = {
     destination: {
       label: "Preferred Study Destination",
       placeholder: "Select a country",
-      options: [
-        "Australia",
-        "USA",
-        "UK",
-        "Canada",
-        "Japan",
-        "Other",
-      ],
+      options: ["Australia", "USA", "UK", "Canada", "Japan", "Other"],
       required: true,
     },
     course: {

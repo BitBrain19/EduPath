@@ -11,11 +11,13 @@ const ContactInfo = () => {
       initial={{ opacity: 0, x: 50 }}
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.6 }}
-      className="space-y-6"
+      className="space-y-8 h-full flex flex-col"
     >
-      <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-xl">
-        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 sm:mb-6">Get in Touch</h2>
-        <div className="space-y-4">
+      <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-gray-100 flex-grow">
+        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 sm:mb-8">
+          Get in Touch
+        </h2>
+        <div className="space-y-6">
           {contactDetails.map((detail, index) => (
             <motion.div
               key={detail.title}
@@ -25,21 +27,32 @@ const ContactInfo = () => {
               whileHover={{ x: 5 }}
             >
               {detail.link ? (
-                <Link href={detail.link} target={detail.link.startsWith("http") ? "_blank" : undefined}>
-                  <div className={`${detail.bgColor} rounded-lg p-4 flex items-start space-x-4 hover:shadow-md transition-all cursor-pointer`}>
-                    <detail.icon className={`${detail.color} text-2xl mt-1`} />
+                <Link
+                  href={detail.link}
+                  target={detail.link.startsWith("http") ? "_blank" : undefined}
+                >
+                  <div
+                    className={`${detail.bgColor} rounded-xl p-4 flex items-start space-x-4 hover:shadow-md transition-all cursor-pointer`}
+                  >
+                    <detail.icon className={`${detail.color} text-2xl mt-1 flex-shrink-0`} />
                     <div>
-                      <h3 className="font-semibold text-gray-900 mb-1">{detail.title}</h3>
-                      <p className="text-gray-700">{detail.content}</p>
+                      <h3 className="font-semibold text-gray-900 mb-1">
+                        {detail.title}
+                      </h3>
+                      <p className="text-gray-700 leading-relaxed">{detail.content}</p>
                     </div>
                   </div>
                 </Link>
               ) : (
-                <div className={`${detail.bgColor} rounded-lg p-4 flex items-start space-x-4`}>
-                  <detail.icon className={`${detail.color} text-2xl mt-1`} />
+                <div
+                  className={`${detail.bgColor} rounded-xl p-4 flex items-start space-x-4`}
+                >
+                  <detail.icon className={`${detail.color} text-2xl mt-1 flex-shrink-0`} />
                   <div>
-                    <h3 className="font-semibold text-gray-900 mb-1">{detail.title}</h3>
-                    <p className="text-gray-700">{detail.content}</p>
+                    <h3 className="font-semibold text-gray-900 mb-1">
+                      {detail.title}
+                    </h3>
+                    <p className="text-gray-700 leading-relaxed">{detail.content}</p>
                   </div>
                 </div>
               )}
@@ -50,20 +63,24 @@ const ContactInfo = () => {
 
       <motion.div
         whileHover={{ scale: 1.02 }}
-        className="bg-gradient-to-r from-green-500 to-green-600 rounded-2xl p-6 text-white"
+        className="bg-gradient-to-r from-green-500 to-green-600 rounded-2xl p-8 text-white shadow-lg"
       >
-        <div className="flex items-center space-x-4">
-          <FaWhatsapp className="text-4xl" />
+        <div className="flex items-center space-x-4 mb-6">
+          <FaWhatsapp className="text-4xl sm:text-5xl" />
           <div>
-            <h3 className="text-xl font-bold mb-1">{whatsappData.title}</h3>
-            <p className="text-green-50">{whatsappData.description}</p>
+            <h3 className="text-xl sm:text-2xl font-bold mb-1">{whatsappData.title}</h3>
+            <p className="text-green-50 text-sm sm:text-base opacity-90">{whatsappData.description}</p>
           </div>
         </div>
-        <Link href={whatsappData.link} target="_blank" rel="noopener noreferrer">
+        <Link
+          href={whatsappData.link}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="mt-4 w-full bg-white text-green-600 px-6 py-3 rounded-lg font-semibold hover:bg-green-50 transition-colors"
+            className="w-full bg-white text-green-600 px-6 py-4 rounded-xl font-bold shadow-md hover:bg-green-50 transition-colors"
           >
             {whatsappData.buttonText}
           </motion.button>
@@ -74,4 +91,3 @@ const ContactInfo = () => {
 };
 
 export default ContactInfo;
-

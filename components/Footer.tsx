@@ -2,13 +2,18 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { FaGraduationCap, FaPhone, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
-import { 
-  companyInfo, 
-  quickLinks, 
-  studyDestinationLinks, 
-  socialLinks, 
-  contactInfo 
+import {
+  FaGraduationCap,
+  FaPhone,
+  FaEnvelope,
+  FaMapMarkerAlt,
+} from "react-icons/fa";
+import {
+  companyInfo,
+  quickLinks,
+  studyDestinationLinks,
+  socialLinks,
+  contactInfo,
 } from "@/data/footerdata";
 
 const Footer = () => {
@@ -141,7 +146,10 @@ const Footer = () => {
           transition={{ duration: 0.5, delay: 0.4 }}
           className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400 text-sm"
         >
-          <p>&copy; {new Date().getFullYear()} {companyInfo.name} Consultancy. All rights reserved.</p>
+          <p>
+            &copy; {new Date().getFullYear()} {companyInfo.name} Consultancy.
+            All rights reserved.
+          </p>
         </motion.div>
       </div>
     </footer>
@@ -149,4 +157,3 @@ const Footer = () => {
 };
 
 export default Footer;
-

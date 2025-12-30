@@ -5,6 +5,17 @@ const config: Config = {
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./data/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  safelist: [
+    "from-blue-500",
+    "to-blue-600",
+    "from-green-500",
+    "to-green-600",
+    "from-purple-500",
+    "to-purple-600",
+    "from-orange-500",
+    "to-orange-600",
   ],
   theme: {
     extend: {

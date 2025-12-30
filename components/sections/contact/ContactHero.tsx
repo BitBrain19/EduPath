@@ -5,10 +5,10 @@ import { contactHeroData } from "@/data/contactdata";
 
 const ContactHero = () => {
   return (
-    <section className="relative min-h-[40vh] flex items-center bg-gradient-to-br from-primary-900 via-primary-800 to-primary-700 overflow-hidden">
-      <div className="absolute inset-0 overflow-hidden">
+    <section className="relative min-h-[50vh] flex items-center bg-gradient-to-br from-primary-900 via-primary-800 to-primary-700 overflow-hidden">
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
-          className="absolute top-20 right-20 w-96 h-96 bg-primary-500 rounded-full mix-blend-multiply filter blur-xl opacity-20"
+          className="absolute top-20 right-20 w-96 h-96 bg-primary-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20"
           animate={{
             scale: [1, 1.2, 1],
             rotate: [0, 90, 0],
@@ -27,8 +27,10 @@ const ContactHero = () => {
           transition={{ duration: 0.8 }}
           className="text-center text-white max-w-3xl mx-auto"
         >
-          <h1 className="text-5xl md:text-6xl font-bold mb-6">{contactHeroData.title}</h1>
-          <p className="text-xl md:text-2xl text-gray-200">
+          <h1 className="text-5xl md:text-6xl font-bold mb-6 drop-shadow-lg">
+            {contactHeroData.title}
+          </h1>
+          <p className="text-xl md:text-2xl text-gray-100 font-medium drop-shadow-md">
             {contactHeroData.description}
           </p>
         </motion.div>
@@ -38,4 +40,3 @@ const ContactHero = () => {
 };
 
 export default ContactHero;
-

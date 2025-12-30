@@ -116,7 +116,7 @@ const Navbar = () => {
             <span className={`text-xl sm:text-2xl font-bold transition-colors ${
               shouldShowWhiteText ? "text-white" : "text-primary-600"
             }`}>
-              EduPath
+              {companyName}
             </span>
           </Link>
 
@@ -124,7 +124,7 @@ const Navbar = () => {
           <div className="hidden lg:flex items-center space-x-4 xl:space-x-8">
             {navLinks.map((link) => (
               <Link
-              {companyName}link.href}
+                key={link.href}
                 href={link.href}
                 className={`relative px-2 xl:px-3 py-2 text-sm xl:text-base font-medium transition-colors whitespace-nowrap ${
                   isActive(link.href)

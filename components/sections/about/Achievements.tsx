@@ -9,6 +9,13 @@ const Achievements = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
+  const achievementColors: Record<string, string> = {
+    "Award-Winning Service": "from-yellow-400 to-yellow-600",
+    "50+ Partner Universities": "from-blue-500 to-blue-600",
+    "Certified Consultants": "from-green-500 to-green-600",
+    "Trusted by Thousands": "from-purple-500 to-purple-600",
+  };
+
   return (
     <section ref={ref} className="py-12 sm:py-16 md:py-20 bg-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -38,19 +45,18 @@ const Achievements = () => {
                 whileHover={{ y: -10, scale: 1.05 }}
                 className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-8 shadow-lg text-center h-full"
               >
-                <motion.div
-                  whileHover={{ rotate: 360 }}
-                  transition={{ duration: 0.5 }}
-                  className={`w-20 h-20 bg-gradient-to-br ${achievement.color} rounded-full flex items-center justify-center mx-auto mb-6`}
+                <div
+                  className={`w-20 h-20 bg-gradient-to-br ${
+                    achievementColors[achievement.title] ||
+                    "from-gray-500 to-gray-600"
+                  } rounded-full flex items-center justify-center mx-auto mb-6`}
                 >
                   <achievement.icon className="text-white text-3xl" />
-                </motion.div>
+                </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">
                   {achievement.title}
                 </h3>
-                <p className="text-gray-600">
-                  {achievement.description}
-                </p>
+                <p className="text-gray-600">{achievement.description}</p>
               </motion.div>
             </motion.div>
           ))}
@@ -61,4 +67,3 @@ const Achievements = () => {
 };
 
 export default Achievements;
-

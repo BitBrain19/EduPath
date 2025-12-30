@@ -27,7 +27,9 @@ const ServicesHero = () => {
           transition={{ duration: 0.8 }}
           className="text-center text-white max-w-3xl mx-auto"
         >
-          <h1 className="text-5xl md:text-6xl font-bold mb-6">{servicesHeroData.title}</h1>
+          <h1 className="text-5xl md:text-6xl font-bold mb-6">
+            {servicesHeroData.title}
+          </h1>
           <p className="text-xl md:text-2xl text-gray-200">
             {servicesHeroData.description}
           </p>
@@ -38,4 +40,3 @@ const ServicesHero = () => {
 };
 
 export default ServicesHero;
-

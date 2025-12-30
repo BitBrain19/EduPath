@@ -47,7 +47,7 @@ const Testimonials = () => {
                 </div>
                 <FaQuoteLeft className="text-primary-600 text-3xl mb-4" />
                 <p className="text-gray-700 mb-6 flex-grow italic">
-                  "{testimonial.text}"
+                  &ldquo;{testimonial.text}&rdquo;
                 </p>
                 <div className="flex items-center space-x-4">
                   <div className="relative w-16 h-16 rounded-full overflow-hidden ring-2 ring-primary-200">
@@ -60,9 +60,15 @@ const Testimonials = () => {
                     />
                   </div>
                   <div>
-                    <h4 className="font-bold text-gray-900">{testimonial.name}</h4>
-                    <p className="text-sm text-gray-600">{testimonial.university}</p>
-                    <p className="text-sm text-primary-600">{testimonial.country}</p>
+                    <h4 className="font-bold text-gray-900">
+                      {testimonial.name}
+                    </h4>
+                    <p className="text-sm text-gray-600">
+                      {testimonial.university}
+                    </p>
+                    <p className="text-sm text-primary-600">
+                      {testimonial.country}
+                    </p>
                   </div>
                 </div>
               </motion.div>
@@ -75,4 +81,3 @@ const Testimonials = () => {
 };
 
 export default Testimonials;
-

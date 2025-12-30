@@ -68,14 +68,19 @@ section[id] {
 }
 
 /* Smooth transitions for all interactive elements */
-button, a, [role="button"] {
-  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform;
+button,
+a,
+[role="button"] {
+  transition-property: color, background-color, border-color,
+    text-decoration-color, fill, stroke, opacity, box-shadow, transform;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
 }
 
 /* Performance optimizations */
-img, picture, video {
+img,
+picture,
+video {
   content-visibility: auto;
 }
 
@@ -111,9 +116,11 @@ body {
 
 /* Optimize touch targets for mobile */
 @media (max-width: 768px) {
-  button, a[href], input[type="button"], input[type="submit"] {
+  button,
+  a[href],
+  input[type="button"],
+  input[type="submit"] {
     min-height: 44px;
     min-width: 44px;
   }
 }
-

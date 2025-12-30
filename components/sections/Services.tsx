@@ -10,6 +10,13 @@ const Services = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
+  const serviceColors: { [key: string]: string } = {
+    "Free Counseling": "from-blue-500 to-blue-600",
+    "Application Support": "from-green-500 to-green-600",
+    "Visa Processing": "from-purple-500 to-purple-600",
+    "Test Preparation": "from-orange-500 to-orange-600",
+  };
+
   return (
     <section ref={ref} className="py-12 sm:py-16 md:py-20 bg-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -23,7 +30,8 @@ const Services = () => {
             Our Services
           </h2>
           <p className="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto px-4">
-            Comprehensive support for your study abroad journey from start to finish
+            Comprehensive support for your study abroad journey from start to
+            finish
           </p>
         </motion.div>
 
@@ -36,16 +44,16 @@ const Services = () => {
               transition={{ duration: 0.6, delay: index * 0.1 }}
             >
               <motion.div
-                whileHover={{ y: -10, rotate: [0, -5, 5, -5, 0] }}
+                whileHover={{ y: -8 }}
                 className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 h-full flex flex-col group"
               >
-                <motion.div
-                  whileHover={{ scale: 1.1, rotate: 360 }}
-                  transition={{ duration: 0.5 }}
-                  className={`w-16 h-16 bg-gradient-to-br ${service.color} rounded-xl flex items-center justify-center mb-6 mx-auto shadow-lg group-hover:shadow-xl`}
+                <div
+                  className={`w-16 h-16 bg-gradient-to-br ${
+                    serviceColors[service.title] || "from-gray-500 to-gray-600"
+                  } rounded-xl flex items-center justify-center mb-6 mx-auto shadow-lg group-hover:shadow-xl transition-shadow duration-300`}
                 >
                   <service.icon className="text-white text-2xl" />
-                </motion.div>
+                </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3 text-center">
                   {service.title}
                 </h3>
@@ -79,4 +87,3 @@ const Services = () => {
 };
 
 export default Services;
-

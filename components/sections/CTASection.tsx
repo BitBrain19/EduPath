@@ -12,7 +12,10 @@ const CTASection = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section ref={ref} className="py-12 sm:py-16 md:py-20 bg-gradient-to-r from-primary-600 to-primary-800 relative overflow-hidden">
+    <section
+      ref={ref}
+      className="py-12 sm:py-16 md:py-20 bg-gradient-to-r from-primary-600 to-primary-800 relative overflow-hidden"
+    >
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-10 overflow-hidden">
         <motion.div
@@ -73,7 +76,9 @@ const CTASection = () => {
                 className="flex items-center justify-center space-x-2 bg-transparent border-2 border-white text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold text-base sm:text-lg hover:bg-white hover:text-primary-700 transition-all duration-300 w-full sm:w-auto"
               >
                 <FaPhone className="text-lg sm:text-xl" />
-                <span className="whitespace-nowrap">{ctaData.buttons.secondary.text}</span>
+                <span className="whitespace-nowrap">
+                  {ctaData.buttons.secondary.text}
+                </span>
               </motion.button>
             </a>
           </div>
@@ -84,4 +89,3 @@ const CTASection = () => {
 };
 
 export default CTASection;
-

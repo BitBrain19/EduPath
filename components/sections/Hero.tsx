@@ -8,14 +8,14 @@ import { heroData } from "@/data/homepagedata";
 
 const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-center bg-gradient-to-br from-primary-900 via-primary-800 to-primary-700 overflow-hidden">
+    <section className="relative min-h-screen flex items-center bg-gradient-to-br from-primary-900 via-primary-800 to-primary-700 overflow-hidden pb-20">
       {/* Animated Background Elements */}
-      <div className="absolute inset-0 overflow-hidden">
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
-          className="absolute top-20 left-10 w-72 h-72 bg-primary-500 rounded-full mix-blend-multiply filter blur-xl opacity-20"
+          className="absolute top-20 left-10 w-72 h-72 bg-primary-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10"
           animate={{
-            x: [0, 100, 0],
-            y: [0, -50, 0],
+            x: [0, 50, 0],
+            y: [0, -30, 0],
           }}
           transition={{
             duration: 20,
@@ -24,10 +24,10 @@ const Hero = () => {
           }}
         />
         <motion.div
-          className="absolute bottom-20 right-10 w-96 h-96 bg-secondary-500 rounded-full mix-blend-multiply filter blur-xl opacity-20"
+          className="absolute bottom-20 right-10 w-96 h-96 bg-secondary-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10"
           animate={{
-            x: [0, -100, 0],
-            y: [0, 50, 0],
+            x: [0, -50, 0],
+            y: [0, 30, 0],
           }}
           transition={{
             duration: 25,
@@ -50,17 +50,19 @@ const Hero = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2, duration: 0.8 }}
-              className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight"
+              className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight tracking-tight"
             >
               {heroData.title}{" "}
-              <span className="text-secondary-400">{heroData.highlightedWord}</span>
+              <span className="text-secondary-400 inline-block">
+                {heroData.highlightedWord}
+              </span>
             </motion.h1>
 
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4, duration: 0.8 }}
-              className="text-lg sm:text-xl md:text-2xl text-gray-200 mb-4 font-semibold"
+              className="text-xl sm:text-2xl md:text-3xl text-gray-100 mb-6 font-semibold"
             >
               {heroData.subtitle}
             </motion.p>
@@ -69,7 +71,7 @@ const Hero = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.6, duration: 0.8 }}
-              className="text-base sm:text-lg text-gray-300 mb-6 sm:mb-8 leading-relaxed"
+              className="text-base sm:text-lg text-gray-300 mb-8 sm:mb-10 leading-relaxed max-w-lg"
             >
               {heroData.description}
             </motion.p>
@@ -84,19 +86,23 @@ const Hero = () => {
                 <motion.button
                   whileHover={{ scale: 1.05, y: -2 }}
                   whileTap={{ scale: 0.95 }}
-                  className="flex items-center justify-center space-x-2 bg-white text-primary-700 px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold text-base sm:text-lg shadow-xl hover:shadow-2xl transition-all duration-300 w-full sm:w-auto"
+                  className="flex items-center justify-center space-x-2 bg-white text-primary-700 px-8 py-4 rounded-xl font-bold text-lg shadow-xl hover:shadow-2xl transition-all duration-300 w-full sm:w-auto"
                 >
-                  <FaGraduationCap className="text-lg sm:text-xl" />
+                  <FaGraduationCap className="text-xl" />
                   <span>{heroData.buttons.primary.text}</span>
                 </motion.button>
               </Link>
-              <Link href={heroData.buttons.secondary.href} target="_blank" rel="noopener noreferrer">
+              <Link
+                href={heroData.buttons.secondary.href}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <motion.button
                   whileHover={{ scale: 1.05, y: -2 }}
                   whileTap={{ scale: 0.95 }}
-                  className="flex items-center justify-center space-x-2 bg-[#25D366] text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-semibold text-base sm:text-lg shadow-xl hover:shadow-2xl transition-all duration-300 w-full sm:w-auto"
+                  className="flex items-center justify-center space-x-2 bg-[#25D366] text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl hover:shadow-2xl transition-all duration-300 w-full sm:w-auto"
                 >
-                  <FaWhatsapp className="text-lg sm:text-xl" />
+                  <FaWhatsapp className="text-xl" />
                   <span>{heroData.buttons.secondary.text}</span>
                 </motion.button>
               </Link>
@@ -112,7 +118,7 @@ const Hero = () => {
           >
             <motion.div
               animate={{
-                y: [0, -20, 0],
+                y: [0, -10, 0],
               }}
               transition={{
                 duration: 6,
@@ -120,7 +126,7 @@ const Hero = () => {
                 ease: "easeInOut",
               }}
             >
-              <div className="relative w-full h-[300px] sm:h-[400px] md:h-[500px] lg:h-[600px] rounded-2xl overflow-hidden shadow-2xl ring-4 ring-white/20">
+              <div className="relative w-full h-[300px] sm:h-[400px] md:h-[500px] lg:h-[600px] rounded-2xl overflow-hidden shadow-2xl ring-4 ring-white/10">
                 <Image
                   src={heroData.heroImage.src}
                   alt={heroData.heroImage.alt}
@@ -129,7 +135,7 @@ const Hero = () => {
                   priority
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 50vw"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-primary-900/50 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-primary-900/30 to-transparent"></div>
               </div>
             </motion.div>
           </motion.div>
@@ -146,12 +152,12 @@ const Hero = () => {
         <motion.div
           animate={{ y: [0, 10, 0] }}
           transition={{ duration: 1.5, repeat: Infinity }}
-          className="w-6 h-10 border-2 border-white rounded-full flex justify-center"
+          className="w-6 h-10 border-2 border-white/50 rounded-full flex justify-center p-1"
         >
           <motion.div
             animate={{ y: [0, 12, 0] }}
             transition={{ duration: 1.5, repeat: Infinity }}
-            className="w-1 h-3 bg-white rounded-full mt-2"
+            className="w-1 h-3 bg-white rounded-full"
           />
         </motion.div>
       </motion.div>
@@ -160,4 +166,3 @@ const Hero = () => {
 };
 
 export default Hero;
-

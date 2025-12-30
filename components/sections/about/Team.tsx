@@ -12,7 +12,10 @@ const Team = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section ref={ref} className="py-12 sm:py-16 md:py-20 bg-gradient-to-br from-primary-50 to-secondary-50">
+    <section
+      ref={ref}
+      className="py-12 sm:py-16 md:py-20 bg-gradient-to-br from-primary-50 to-secondary-50"
+    >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -87,4 +90,3 @@ const Team = () => {
 };
 
 export default Team;
-

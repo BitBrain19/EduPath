@@ -2,13 +2,20 @@ import dynamic from "next/dynamic";
 import ContactHero from "@/components/sections/contact/ContactHero";
 
 // Dynamically import contact sections for better performance
-const ContactForm = dynamic(() => import("@/components/sections/contact/ContactForm"));
-const ContactInfo = dynamic(() => import("@/components/sections/contact/ContactInfo"));
-const MapSection = dynamic(() => import("@/components/sections/contact/MapSection"));
+const ContactForm = dynamic(
+  () => import("@/components/sections/contact/ContactForm")
+);
+const ContactInfo = dynamic(
+  () => import("@/components/sections/contact/ContactInfo")
+);
+const MapSection = dynamic(
+  () => import("@/components/sections/contact/MapSection")
+);
 
 export const metadata = {
   title: "Contact Us | EduPath Consultancy",
-  description: "Get in touch with EduPath Consultancy. Located in Putalisadak, Kathmandu. Call us at +977 985-1234567 or email info@edupath.com.np",
+  description:
+    "Get in touch with EduPath Consultancy. Located in Putalisadak, Kathmandu. Call us at +977 985-1234567 or email info@edupath.com.np",
 };
 
 export default function ContactPage() {
@@ -25,4 +32,3 @@ export default function ContactPage() {
     </main>
   );
 }
-

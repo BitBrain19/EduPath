@@ -5,7 +5,13 @@ import { useRef, useEffect, useState } from "react";
 import { FaCheckCircle } from "react-icons/fa";
 import { stats, whyChooseUsFeatures } from "@/data/homepagedata";
 
-const AnimatedCounter = ({ value, suffix }: { value: number; suffix: string }) => {
+const AnimatedCounter = ({
+  value,
+  suffix,
+}: {
+  value: number;
+  suffix: string;
+}) => {
   const [count, setCount] = useState(0);
   const ref = useRef<HTMLDivElement>(null);
   const isInView = useInView(ref, { once: true });
@@ -31,17 +37,23 @@ const AnimatedCounter = ({ value, suffix }: { value: number; suffix: string }) =
     }
   }, [isInView, value]);
 
-  return <div ref={ref}>{count}{suffix}</div>;
+  return (
+    <div ref={ref}>
+      {count}
+      {suffix}
+    </div>
+  );
 };
 
 const WhyChooseUs = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
-
-
   return (
-    <section ref={ref} className="py-12 sm:py-16 md:py-20 bg-gradient-to-br from-primary-50 to-secondary-50">
+    <section
+      ref={ref}
+      className="py-12 sm:py-16 md:py-20 bg-gradient-to-br from-primary-50 to-secondary-50"
+    >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -117,4 +129,3 @@ const WhyChooseUs = () => {
 };
 
 export default WhyChooseUs;
-

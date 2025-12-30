@@ -30,8 +30,10 @@ export const countries: Country[] = [
     id: "australia",
     name: "Australia",
     flag: "https://flagcdn.com/w320/au.png",
-    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80",
-    description: "World-class universities and stunning landscapes await you in Australia.",
+    image:
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80",
+    description:
+      "World-class universities and stunning landscapes await you in Australia.",
     details: {
       universities: "43 universities",
       cost: "AUD $20,000 - $45,000/year",
@@ -49,8 +51,10 @@ export const countries: Country[] = [
     id: "usa",
     name: "USA",
     flag: "https://flagcdn.com/w320/us.png",
-    image: "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&q=80",
-    description: "Top-ranked institutions and diverse opportunities in the United States.",
+    image:
+      "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&q=80",
+    description:
+      "Top-ranked institutions and diverse opportunities in the United States.",
     details: {
       universities: "4000+ universities",
       cost: "USD $20,000 - $60,000/year",
@@ -68,7 +72,8 @@ export const countries: Country[] = [
     id: "uk",
     name: "United Kingdom",
     flag: "https://flagcdn.com/w320/gb.png",
-    image: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800&q=80",
+    image:
+      "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800&q=80",
     description: "Rich academic heritage and cultural excellence in the UK.",
     details: {
       universities: "130+ universities",
@@ -87,7 +92,8 @@ export const countries: Country[] = [
     id: "canada",
     name: "Canada",
     flag: "https://flagcdn.com/w320/ca.png",
-    image: "https://images.unsplash.com/photo-1519834785169-98be25ec3f84?w=800&q=80",
+    image:
+      "https://images.unsplash.com/photo-1519834785169-98be25ec3f84?w=800&q=80",
     description: "High-quality education and welcoming environment in Canada.",
     details: {
       universities: "96 universities",
@@ -106,7 +112,8 @@ export const countries: Country[] = [
     id: "japan",
     name: "Japan",
     flag: "https://flagcdn.com/w320/jp.png",
-    image: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80",
+    image:
+      "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80",
     description: "Innovation, technology, and unique culture in Japan.",
     details: {
       universities: "780+ universities",
