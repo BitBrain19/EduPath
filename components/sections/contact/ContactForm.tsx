@@ -43,7 +43,7 @@ const ContactForm = () => {
       initial={{ opacity: 0, x: -50 }}
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.6 }}
-      className="bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-gray-100"
+      className="bg-white rounded-2xl p-6 sm:p-8 shadow-2xl border border-gray-100"
     >
       <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 sm:mb-8">Send us a Message</h2>
       

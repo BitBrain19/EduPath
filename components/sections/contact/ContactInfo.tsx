@@ -13,7 +13,7 @@ const ContactInfo = () => {
       transition={{ duration: 0.6 }}
       className="space-y-8 h-full flex flex-col"
     >
-      <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-gray-100 flex-grow">
+      <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-2xl border border-gray-100 flex-grow">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 sm:mb-8">
           Get in Touch
         </h2>
